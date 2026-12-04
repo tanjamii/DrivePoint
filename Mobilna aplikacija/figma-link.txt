@@ -2,6 +2,7 @@ FIGMA – DRIVEPOINT MOBILNA APLIKACIJA
 
 Link ka dizajnu i interaktivnom prototipu:
 https://www.figma.com/design/mFSLSj2XTSf69LN9CRwQOV/DrivePoint-%E2%80%93-Mobilna-aplikacija?node-id=0-1&t=Fbgr0oPjjxQSQWRP-1
+https://www.figma.com/proto/mFSLSj2XTSf69LN9CRwQOV/DrivePoint-%E2%80%93-Mobilna-aplikacija?node-id=1-3&p=f&t=o3U9AJEv85LaRF5Y-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A3
 
 Trenutno izrađeni ekrani:
 Prijava korisnika
